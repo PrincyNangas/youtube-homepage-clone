@@ -1,0 +1,110 @@
+
+.sidebar {
+  width: 240px;
+  height: calc(100vh - 56px);
+  background-color: #0f0f0f;
+  color: #f1f1f1;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 12px;
+  box-sizing: border-box;
+
+  position: fixed;
+  top: 56px;
+  left: 0;
+}
+
+/* Hide scrollbar normally */
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 10px;
+}
+
+.sidebar:hover::-webkit-scrollbar-thumb {
+  background-color: #717171;
+}
+
+/* Section */
+.sidebar-section {
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #303030;
+}
+
+/* Section heading */
+.sidebar-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  padding: 8px 12px;
+  margin: 0;
+}
+
+/* Individual menu item */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  height: 40px;
+  padding: 0 12px;
+
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 400;
+
+  transition: background-color 0.2s ease;
+}
+
+/* Hover effect */
+.sidebar-item:hover {
+  background-color: #272727;
+}
+
+/* Active Home item */
+.sidebar-section:first-child .sidebar-item:first-of-type {
+  background-color: #272727;
+  font-weight: 600;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 72px;
+    padding: 12px 8px;
+  }
+
+  .sidebar-item {
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+  }
+
+  .sidebar-item span {
+    display: none;
+  }
+
+  .sidebar-heading {
+    display: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+}
+
