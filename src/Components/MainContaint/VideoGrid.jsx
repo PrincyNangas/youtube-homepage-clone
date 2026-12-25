@@ -1,8 +1,7 @@
 import VideoCard from "./VideoCard";
-import videos from "./Videos";
 import "./VideoGrid.css";
 
-const VideoGrid = () => {
+const VideoGrid = ({ videos = [] }) => {
   return (
     <div className="video-grid">
       {videos.map((video) => (
